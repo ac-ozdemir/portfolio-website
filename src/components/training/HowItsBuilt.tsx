@@ -6,7 +6,7 @@ import MetricGlossary from "./MetricGlossary";
 import ToolChips from "./ToolChips";
 
 // Case study copy approved by Ahmet (2026-10-04); Faz 3 additions approved
-// 2026-10-11 (Training repo: docs/case-study-draft.md).
+// 2026-10-11, Terra comparison 2026-11-29 (Training repo: docs/case-study-draft.md).
 const INTRO =
   "Strava and Garmin show single workouts well, but not how training load builds up across running and CrossFit, or whether I’m actually getting fitter. I wanted one view that answers both, built the way I’d build it at work.";
 
@@ -38,9 +38,16 @@ const LATER_SECTIONS: {
     ],
   },
   {
+    title: "Compared with a commercial score",
+    paragraphs: [
+      "Wearable data platforms sell ready-made versions of the same idea. Terra’s Health Scores include an activity TRIMP built from average heart rate, duration and a rolling 30-day maximum heart rate. Mine uses the same session inputs but fixes the personal parameters: resting heart rate 48, maximum 185 and Banister’s coefficient for men. It also carries load forward into fitness, fatigue and form, which Terra’s documented scores don’t include.",
+      "The bigger difference is transparency. Terra describes its scores as proprietary and publishes no formula or validation, which makes sense for a product that has to work across many devices. Here every step is in the code, and the result is checked against a second model. The trade-off is reach: their score needs no setup, mine needs the three numbers above and fits one athlete.",
+    ],
+  },
+  {
     title: "What real data revealed",
     paragraphs: [
-      "Automatic 1 km laps looked like intervals and had to be filtered out; requiring at least 90% of lactate-threshold heart rate separates real interval work from steady running. Short reps are left out on purpose: 400–800 m repeats are run faster than VO2max pace and would inflate the estimate. A single 210 bpm reading on a HIIT session was an optical-sensor spike, so maximum heart rate is set from the highest plausible value instead.",
+      "Automatic 1 km laps looked like intervals and had to be filtered out; requiring at least 90% of lactate-threshold heart rate separates real interval work from steady running. Short reps are left out on purpose: 400–800 m repeats are run faster than VO2max pace and would inflate the estimate.",
     ],
   },
   {
